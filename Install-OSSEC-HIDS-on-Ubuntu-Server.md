@@ -19,12 +19,12 @@ Setelah mengextract maka akan terbentuk folder dan jalankan perintah berikut ini
 cd ossec-hids-${VER}
 sudo sh install.sh
 ```
-1. Setting Bahasa
+**1. Setting Bahasa**
 Atur bahasa menggunakan bahasa inggris
 ```bash
 (en/br/cn/de/el/es/fr/hu/it/jp/nl/pl/ru/sr/tr) [en]: en
 ```
-2. Tekan <ENTER> dan continue
+**2. Tekan <ENTER> dan continue**
 ```bash
 OSSEC HIDS v3.1.0 Installation Script - http://www.ossec.net
  
@@ -37,15 +37,15 @@ OSSEC HIDS v3.1.0 Installation Script - http://www.ossec.net
 
   -- Press ENTER to continue or Ctrl-C to abort. --
 ```
-3. Pilih local type install
+**3. Pilih local type install**
 ```bash
 What kind of installation do you want (server, agent, local, hybrid or help)? local
 ```
-4. Atur lokasi penginstall OSSEC HIDS ```bash /var/ossec```, kemudian enter.
+**4. Atur lokasi penginstall OSSEC HIDS ```bash /var/ossec```, kemudian enter.**
 ```bash
 Installation will be made at  /var/ossec .
 ```
-5. Konfigurasi OSSEC HIDS
+**5. Konfigurasi OSSEC HIDS**
 ```bash
   3.1- Do you want e-mail notification? (y/n) [y]: y
    - What's your e-mail address? admin@example.com
