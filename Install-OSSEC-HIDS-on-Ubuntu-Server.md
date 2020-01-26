@@ -123,5 +123,7 @@ Untuk memberhentikan OSSEC HIDS gunakan perintah berikut ini :
 ```bash
 sudo vim /var/ossec/etc/ossec.conf
 ```
+# Install OSSEC Web UI
+
 
 
