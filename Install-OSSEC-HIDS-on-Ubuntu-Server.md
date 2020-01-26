@@ -168,7 +168,8 @@ masukan script berikut
      CustomLog /var/log/apache2/moodle-access.log combined
 </VirtualHost>
 ```
-Ubah ```example.com ``` dengan nama Domain atau IP Address, kemudian save dan exit dengan perintah ``` :wq ```.
+Ubah ```example.com ``` dengan nama Domain atau IP Address, kemudian save dan exit dengan perintah ``` :wq ```
+
 Aktifkan Apache rewrite module
 ```bash
 sudo a2enmod rewrite
@@ -193,7 +194,7 @@ $ sudo systemctl status apache2.service
 
 Nov 23 09:05:56 deb9 systemd[1]: Starting The Apache HTTP Server...
 ```
-BUka Link [http://ossec.example.com](http://ossec.example.com) dan masukan username dan password.
+Buka Link [http://ossec.example.com](http://ossec.example.com) dan masukan username dan password.
 
 
 
