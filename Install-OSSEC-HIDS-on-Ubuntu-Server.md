@@ -7,8 +7,8 @@ sudo apt install -y php php-cli php-common libapache2-mod-php apache2-utils send
 # Install OSSEC on Ubuntu
 Setelah dependensi terinstall kemudian download OSSEC HIDS dengan perintah berikut :
 ```bash
-export VER="3.1.0"
-wget https://github.com/ossec/ossec-hids/archive/${VER}.tar.gz
+export OSSEC_VERSION="3.1.0"
+wget https://github.com/ossec/ossec-hids/archive/${OSSEC_VERSION}.tar.gz
 ```
 Kemudian extract dengan menggunakan perintah berikut :
 ```bash
