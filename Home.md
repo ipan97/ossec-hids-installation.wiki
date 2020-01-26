@@ -1,1 +1,2 @@
-Welcome to the OSSEC HIDS Installation wiki!
+# OSSEC
+OSSEC adalah _open source_ HIDS. Perangkat lunka ini melakukan _log analysis, file integrity checking, policy monitoring, rootkit detection, real-time alerting dan active response_. OSSEC memberikan fungsi yang sama seperti SIEM (_Security Information and Event Management_) dan STRM (_Security Threat Response Management_). Aplikasi ini menggunakan arsitektur _client-server_. Komunikasi antara keduanya menggunakan protokol _UDP_ dengan port 1514 dan dienkripsi menggunakan algoritma _symmetric key Blowfish_. _Agent_ yang di monitor dapat berjalan pada bermacam-macam sistem operasi. tetapi _server_ haruslah dipasang pada sistem BSD/Linux/Unix.
