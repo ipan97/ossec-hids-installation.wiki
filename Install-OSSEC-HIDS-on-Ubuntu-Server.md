@@ -168,7 +168,7 @@ masukan script berikut
      CustomLog /var/log/apache2/moodle-access.log combined
 </VirtualHost>
 ```
-Ubah ```bash example.com ``` dengan nama Domain atau IP Address, kemudian save dan exit dengan perintah ```bash :wq ``` .
+Ubah ```example.com ``` dengan nama Domain atau IP Address, kemudian save dan exit dengan perintah ``` :wq ``` .
 Aktifkan Apache rewrite module
 ```bash
 sudo a2enmod rewrite
