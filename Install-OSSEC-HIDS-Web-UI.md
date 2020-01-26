@@ -6,7 +6,7 @@ sudo mv  ossec-wui /srv
 cd /srv/ossec-wui
 sudo ./setup.sh
 ```
-Atur Dashboard admin ```bash username/password``` dan web server username
+Atur Dashboard admin ```username/password``` dan web server username
 ```bash
 trap: SIGHUP: bad trap
 Setting up ossec ui...
