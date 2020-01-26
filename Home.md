@@ -1,1 +1,1 @@
-Welcome to the network-security-uas wiki!
+Welcome to the OSSEC HIDS Installation wiki!
