@@ -10,7 +10,7 @@ Karena IP Target sudah di ketahui yaitu **149.28.147.2**
 
 # DDOS menggunakan Toast
 ![](https://github.com/ipan97/ossec-hids-installation/blob/master/toast/4.PNG)
-https://github.com/ipan97/ossec-hids-installation/blob/master/toast/ip%20kita.PNG
+![](https://github.com/ipan97/ossec-hids-installation/blob/master/toast/ip%20kita.PNG)
 
 # Ping Sesudah
-https://github.com/ipan97/ossec-hids-installation/blob/master/toast/3%20sesudah%20di%20serang.PNG
+![](https://github.com/ipan97/ossec-hids-installation/blob/master/toast/3%20sesudah%20di%20serang.PNG)
